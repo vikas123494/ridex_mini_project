@@ -1,0 +1,10 @@
+Reva Kattigenahalli 3
+Kattigenahalli Bagalur 4
+Bagalur Yelahanka 6
+Yelahanka Hebbal 7
+Hebbal KRpuram 8
+Reva KRpuram 10
+Reva Yelahanka 12
+Bagalur Hebbal 5
+Kattigenahalli Hebbal 9
+Reva Bagalur 8

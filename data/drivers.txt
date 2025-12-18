@@ -1,0 +1,5 @@
+1000|Rajesh Kumar|9876543210|free
+1001|Suresh Babu|9876543211|free
+1002|Mahesh Reddy|9876543212|free
+1003|Ganesh Rao|9876543213|free
+1004|Ramesh Singh|9876543214|free
