@@ -1,81 +1,155 @@
 # RideX - Professional Cab Booking System
 
-## 📁 Project Structure
+RideX is a menu-driven cab booking system developed in C that simulates a real-world ride-booking workflow.
 
-```
-CBP/
-├── src/           # Source Code Files
-│   ├── main.c     # Main program entry point
-│   ├── user.c     # User registration, login, booking
-│   ├── driver.c   # Driver login, ride management
-│   ├── admin.c    # Admin panel, analytics
-│   ├── helpers.c  # Core algorithms & file operations
-│   └── ridex.h    # Header file with all declarations
-├── bin/           # Executable Files
-│   └── ridex_organized.exe  # Main executable
-├── data/          # Data Storage Files
-│   ├── users.dat/txt        # User records
-│   ├── drivers.dat/txt      # Driver records
-│   ├── rides.dat/txt        # Ride bookings
-│   ├── payments.dat/txt     # Payment transactions
-│   └── locations.txt        # Location network
-└── run_ridex_organized.bat  # Easy launcher
-```
+The project focuses on applying Data Structures, Algorithms, modular programming, and file handling to build a complete console-based transportation management system.
 
-## 🚀 How to Run
+---
 
-**Method 1:** Double-click `run_ridex_organized.bat`
-**Method 2:** Run `bin\ridex_organized.exe` from command prompt
+## Project Overview
 
-## 🔑 Login Credentials
+RideX supports multiple types of users and provides a complete booking workflow including:
 
-### User Login (ID + Password)
-- Register new users through option 1
-- Login with User ID and password
-
-### Driver Login (Phone Number)
-- 9876543210 (Rajesh Kumar)
-- 9876543211 (Suresh Babu)  
-- 9876543212 (Mahesh Reddy)
-- 9876543213 (Ganesh Rao)
-- 9876543214 (Ramesh Singh)
-
-### Admin Login
-- Username: admin
-- Password: admin123
-
-## 🎯 Key Features
-
-✅ **Data Structures & Algorithms:**
-- Graph + Dijkstra's Algorithm (shortest path)
-- Circular Queue (ride request management)
-- Hash Table (fast ID lookup)
-- Linked List (driver earnings)
-- Quick Sort & Merge Sort (analytics)
-
-✅ **Professional Features:**
-- Smart driver assignment based on proximity
-- Real-time fare calculation
-- Complete booking workflow
+- User registration and login
+- Driver management
+- Ride booking
+- Driver assignment
+- Fare calculation
 - Payment processing
-- Admin analytics and management
+- Admin analytics
+- Persistent data storage
 
-✅ **File Management:**
-- Binary files (.dat) for fast access
-- Text files (.txt) for human readability
-- Automatic synchronization between formats
+The project was designed to demonstrate how fundamental Data Structures and Algorithms can be applied to a practical software system.
 
-## 🛠️ Compilation
+---
 
-```bash
-gcc -o bin\ridex_organized src\main.c src\user.c src\driver.c src\admin.c src\helpers.c
-```
+## Key Features
 
-## 📊 Academic Project Requirements
+### User Management
 
-- ✅ Menu-driven interface
-- ✅ Multiple data structures implementation
-- ✅ File handling (binary + text)
-- ✅ Algorithm implementation (Dijkstra, sorting)
-- ✅ Modular programming approach
-- ✅ Professional code organization
+- User registration
+- User login
+- User profile management
+- Ride booking
+- Booking history
+
+### Driver Management
+
+- Driver login
+- Driver availability
+- Ride assignment
+- Ride management
+- Driver earnings tracking
+
+### Ride Management
+
+- Ride request handling
+- Smart driver assignment
+- Location-based driver selection
+- Shortest-path calculation
+- Fare calculation
+- Ride status management
+
+### Payment Management
+
+- Payment processing
+- Transaction storage
+- Payment records
+
+### Admin Panel
+
+- Driver management
+- User management
+- Ride monitoring
+- Payment analytics
+- System statistics
+
+---
+
+## Data Structures & Algorithms
+
+One of the main objectives of RideX was to implement core Data Structures and Algorithms in a practical application.
+
+### Graph + Dijkstra's Algorithm
+
+Used to determine the shortest path between locations in the ride network.
+
+### Circular Queue
+
+Used for managing incoming ride requests.
+
+### Hash Table
+
+Used for efficient ID-based lookups.
+
+### Linked List
+
+Used for maintaining driver earnings and related records.
+
+### Sorting Algorithms
+
+Implemented:
+
+- Quick Sort
+- Merge Sort
+
+These are used for processing and organizing analytical data.
+
+---
+
+## System Architecture
+
+```text
+                    RideX
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+        User                   Driver
+          │                       │
+          └───────────┬───────────┘
+                      │
+                Ride Booking
+                      │
+                      ▼
+              Driver Assignment
+                      │
+                      ▼
+              Route Calculation
+                      │
+                      ▼
+               Fare Calculation
+                      │
+                      ▼
+                 Payment
+                      │
+                      ▼
+                Data Storage
+                      │
+                      ▼
+                  Admin
+
+CBP/
+│
+├── src/
+│   ├── main.c          # Main program entry point
+│   ├── user.c          # User registration, login and booking
+│   ├── driver.c        # Driver login and ride management
+│   ├── admin.c         # Admin panel and analytics
+│   ├── helpers.c       # Core algorithms and file operations
+│   └── ridex.h         # Shared declarations
+│
+├── bin/
+│   └── ridex_organized.exe
+│
+├── data/
+│   ├── users.dat
+│   ├── users.txt
+│   ├── drivers.dat
+│   ├── drivers.txt
+│   ├── rides.dat
+│   ├── rides.txt
+│   ├── payments.dat
+│   ├── payments.txt
+│   └── locations.txt
+│
+└── run_ridex_organized.bat
